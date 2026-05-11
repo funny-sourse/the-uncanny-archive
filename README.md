@@ -15,7 +15,7 @@ No explanations. No judgments. Only signals.
 
 ## ◈ ACCESS
 Enter the archive:
-🔗 **[JOIN THE DISCORD SERVER](ВСТАВЬ_СЮДА_СВОЮ_ССЫЛКУ)**
+🔗 **[JOIN THE DISCORD SERVER](https://discord.gg/jntDVUm6gV)**
 
 ## ◈ WARNING
 This space contains experimental aesthetics and uncanny material.
